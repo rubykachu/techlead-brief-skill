@@ -1,5 +1,5 @@
 ---
-name: techlead-brief
+name: techlead-brief-skill
 description: Phân tích một vấn đề hoặc một đề xuất kỹ thuật theo cách của techlead, rồi giải thích hoặc phản biện cho người khác hiểu (khách, BrSE, đồng nghiệp, cấp trên). Dùng khi cần đánh giá đề xuất/thiết kế/MR của người khác, so sánh phương án, viết báo cáo hay tin phản biện để người đọc quyết định được, hoặc khi được hỏi "giải thích giúp", "phản biện đề xuất này", "viết báo cáo gửi khách/BrSE", "phương án nào hợp lý hơn". Use for analysing a technical problem or someone else's proposal and explaining or rebutting it clearly.
 ---
 

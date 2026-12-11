@@ -1,4 +1,4 @@
-# techlead-brief
+# techlead-brief-skill
 
 Skill cho AI agent: phân tích và phản biện kỹ thuật theo kiểu techlead. Ngắn, chắc, đọc một lần là quyết được.
 
@@ -19,27 +19,12 @@ Nhiều skill phân tích ngoài kia viết dài và lan man. Đọc càng nhi�
 5. **Tự phản biện**: bỏ những lý lẽ mà đối phương đáp được ngay.
 6. **Viết ra** theo thứ tự cố định, kèm checklist trước khi gửi.
 
-Nội dung đầy đủ: [`skills/techlead-brief/SKILL.md`](skills/techlead-brief/SKILL.md).
+Nội dung đầy đủ: [`skills/techlead-brief-skill/SKILL.md`](skills/techlead-brief-skill/SKILL.md).
 
 ## Cài đặt
 
-Copy prompt dưới đây, dán vào AI agent bạn đang dùng (Claude Code, Cursor, Codex…). AI sẽ tự cài.
+Dán prompt này vào AI agent bạn đang dùng (Claude Code, Cursor, Codex…):
 
 ```text
-Cài skill "techlead-brief" từ https://github.com/rubykachu/techlead-brief-skill cho tôi.
-1. Tải file skills/techlead-brief/SKILL.md từ nhánh main:
-   https://raw.githubusercontent.com/rubykachu/techlead-brief-skill/main/skills/techlead-brief/SKILL.md
-2. Đặt vào thư mục skill cá nhân của agent đang chạy, giữ nguyên tên thư mục techlead-brief.
-   Với Claude Code là ~/.claude/skills/techlead-brief/SKILL.md.
-   Agent khác thì dùng thư mục skill (hoặc rules) cá nhân của chính agent đó.
-3. Nếu đã có bản cũ thì ghi đè.
-4. Đọc lại file đã cài để xác nhận phần đầu có "name: techlead-brief", rồi báo tôi đường dẫn đã cài.
-```
-
-Muốn cập nhật lên bản mới thì dán lại đúng prompt này.
-
-## Gỡ cài đặt
-
-```text
-Gỡ skill "techlead-brief": xoá thư mục techlead-brief trong thư mục skill cá nhân của agent đang chạy (với Claude Code là ~/.claude/skills/techlead-brief), rồi báo tôi đã xoá đường dẫn nào.
+Hãy cài đặt skill https://github.com/rubykachu/techlead-brief-skill
 ```
